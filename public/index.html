@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>أسواق البلد — سوبر ماركت وعطارة وخضار وفاكهة</title>
+<meta name="description" content="أسواق البلد: سوبر ماركت وعطارة وخضار وفاكهة، أسعار بالكمية، وطلب على واتساب مع توصيل.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="أسواق البلد">
+<meta property="og:title" content="أسواق البلد">
+<meta property="og:description" content="سوبر ماركت وعطارة وخضار وفاكهة، اطلب بالكمية اللي تحبها، وتوصيل لباب البيت.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="أسواق البلد">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=El+Messiri:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css?v=5">
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/"><i></i><span id="brand">أسواق البلد</span></a>
+  <nav class="hnav">
+    <a href="#products">الأصناف</a>
+    <a href="#how">إزاي تطلب</a>
+    <button class="cartbtn" id="cartOpen" type="button">السلة <b id="cartCount">0</b></button>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <span class="badge" id="demoBadge" hidden>نسخة تجريبية — الأصناف والأسعار بيانات نموذج، والمسؤول يقدر يغيرها</span>
+  <h1 id="shopName">أسواق البلد</h1>
+  <p class="tag" id="tagline">سوبر ماركت وعطارة وخضار وفاكهة — اطلب بالكمية اللي تحبها</p>
+  <div class="strip" id="announce" hidden></div>
+
+  <div class="picker" id="branches" hidden>
+    <div class="picker-head">
+      <h2>اختار الفرع</h2>
+      <p>لو بتستلم من فرع، اختار أقرب فرع ليك.</p>
+    </div>
+    <div class="picker-body">
+      <div class="picker-field"><label for="govSel">المحافظة</label><select id="govSel"></select></div>
+      <div class="picker-field"><label for="brSel">الفرع</label><select id="brSel"></select></div>
+      <div class="picker-info" id="brInfo"></div>
+    </div>
+  </div>
+</div>
+</div></section>
+
+<section id="products"><div class="wrap">
+  <div class="toolbar">
+    <div class="search"><input id="q" type="search" placeholder="دور على صنف…" aria-label="بحث في الأصناف"></div>
+    <div class="chips" id="chips"></div>
+  </div>
+  <div class="count" id="count"></div>
+  <div id="grid" class="grid"></div>
+</div></section>
+
+<section id="how"><div class="wrap" style="margin-top:34px">
+  <div class="panel">
+    <h2>إزاي تطلب</h2>
+    <ol style="padding-inline-start:20px;color:var(--muted);font-size:14.5px">
+      <li>حدد الكمية اللي عايزها من كل صنف (مثلا ٢٥٠ جم أو ٥٠ جم) والسعر بيتحسب على طول.</li>
+      <li>ضيف للسلة، واكتب اسمك ورقم موبايلك، واختار توصيل أو استلام.</li>
+      <li>هنفتحلك واتساب برسالة فيها الطلب كامل — تبعتها للمتجر. لو توصيل، الدليفري هيكلمك على رقمك.</li>
+    </ol>
+    <p class="note">الطلب بيتم فعليا على واتساب. الموقع بيسجل نسخة عند المسؤول بس، ومش بياخد أي دفع أونلاين. مصاريف التوصيل بتتفق مع الدليفري على التليفون.</p>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p>الأسعار بالجنيه المصري. الدفع كاش عند الاستلام، ومصاريف التوصيل بتتفق مع الدليفري.</p>
+  <p class="maker">تطوير: المهندس محمود المليجي</p>
+  <p class="fine">صور المنتجات من ويكيميديا كومنز برخص حرة — <a href="/credits">بيانات المصادر والرخص</a></p>
+</div></footer>
+
+<div class="overlay" id="ov"></div>
+<aside class="drawer" id="cart" aria-label="السلة">
+  <div class="head"><h2>السلة</h2><button class="x" id="cartClose" type="button" aria-label="إغلاق">×</button></div>
+  <div class="body" id="cartBody"></div>
+  <div class="foot" id="cartFoot"></div>
+</aside>
+
+<button class="sticky" id="stickyBar" type="button"><span>السلة</span><b id="stickyTotal">٠ ج.م</b></button>
+
+<script src="/app.js?v=5"></script>
+</body>
+</html>
